@@ -4,6 +4,9 @@
 <summary>📢 데일리 스크럼</summary>
 <ul>
 <li>
+<a href="#">2024-12-16 월요일</a>
+</li>
+<li>
 <a href="#">2024-12-17 화요일</a>
 </li>
 <li>
