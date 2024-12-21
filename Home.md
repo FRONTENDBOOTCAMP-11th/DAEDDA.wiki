@@ -103,7 +103,7 @@ Front-End BootCamp 11기 파이널 프로젝트
 <td align="center">22</td>
 <td align="center">23</td>
 <td align="center">24</td>
-<td align="center">25/td>
+<td align="center">25</td>
 <td align="center">26</td>
 <td align="center">27</td>
 <td align="center">28</td>
@@ -165,7 +165,7 @@ Front-End BootCamp 11기 파이널 프로젝트
 <td align="center">19</td>
 <td align="center">20</td>
 <td align="center">21</td>
-<td align="center">22/td>
+<td align="center">22</td>
 <td align="center">23</td>
 <td align="center">24</td>
 <td align="center">25</td>
