@@ -16,7 +16,7 @@
 <a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9012%E2%80%9019-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-12-19 목요일</a>
 </li>
 <li>
-<a href="#">2024-12-20 금요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9012%E2%80%9020-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-12-20 금요일</a>
 </li>
 </ul>
 </details>
