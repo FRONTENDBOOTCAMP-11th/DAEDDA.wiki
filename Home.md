@@ -35,7 +35,7 @@
 <img width="200px" src="" />
 </td>
 <td>
-<img width="200px" src="https://github.com/user-attachments/assets/8be13091-081f-4789-a769-d7ec97e7ab26" />
+<img width="200px" src="" />
 </td>
 </tr>
 </tbody>
