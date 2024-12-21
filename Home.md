@@ -1,1 +1,183 @@
-Welcome to the DAEDDA wiki!
+## 1조 못된고양이😾
+
+# 아르바이트 대타 서비스 DAEDDA
+
+Front-End BootCamp 11기 파이널 프로젝트
+
+## 프로젝트 구성원
+<table>
+<thead>
+<tr>
+<th>
+<a href="#">이도영</a>
+</th>
+<th>
+<a href="#">오동환</a>
+</th>
+<th>
+<a href="#">이희연</a>
+</th>
+<th>
+<a href="#">전선아</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<img width="200px" src="" />
+</td>
+<td>
+<img width="200px" src="" />
+</td>
+<td>
+<img width="200px" src="" />
+</td>
+<td>
+<img width="200px" src="" />
+</td>
+</tr>
+</tbody>
+</table>
+
+## 역할 분담
+
+이도영 - 
+오동환 -   
+이희연 - 
+전선아 -  
+
+## 참고 자료
+
+- [프로젝트 가이드](https://github.com/uzoolove/febc11-final-ins/tree/main)
+
+- [피그마 시안](https://www.figma.com/design/Kdoi45uNf7fQrRKqgSHco2/%EB%8C%80%EB%94%B0?node-id=0-1&t=RRfniPSR1j1vPgUN-1)
+
+- [유저 플로우](https://www.figma.com/board/9PiJjs9cenc90STvGKMWaQ/%EB%AA%BB%EB%90%9C%EA%B3%A0%EC%96%91%EC%9D%B4?node-id=1-2&t=YGTHfuqmsPdZvDil-0)
+
+- [노션 페이지](https://www.notion.so/1-2597dd8bad8d489aa509c3d73c7f65ea)
+
+## 데일리 스크럼
+### 12월
+<table role="table">
+<thead>
+<tr>
+<th align="center">일</th>
+<th align="center">월</th>
+<th align="center">화</th>
+<th align="center">수</th>
+<th align="center">목</th>
+<th align="center">금</th>
+<th align="center">토</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="center">2</td>
+<td align="center">3</td>
+<td align="center">4</td>
+<td align="center">5</td>
+<td align="center">6</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">9</td>
+<td align="center">10</td>
+<td align="center">11</td>
+<td align="center">12</td>
+<td align="center">13</td>
+<td align="center">14</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center">16</td>
+<td align="center">17</td>
+<td align="center">18</td>
+<td align="center">19</td>
+<td align="center">20</td>
+<td align="center">21</td>
+</tr>
+<tr>
+<td align="center">22</td>
+<td align="center">23</td>
+<td align="center">24</td>
+<td align="center">25/td>
+<td align="center">26</td>
+<td align="center">27</td>
+<td align="center">28</td>
+</tr>
+<tr>
+<td align="center">29</td>
+<td align="center">30</td>
+<td align="center">31</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+</tbody>
+</table>
+
+### 1월
+<table role="table">
+<thead>
+<tr>
+<th align="center">일</th>
+<th align="center">월</th>
+<th align="center">화</th>
+<th align="center">수</th>
+<th align="center">목</th>
+<th align="center">금</th>
+<th align="center">토</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">1</td>
+<td align="center">2</td>
+<td align="center">3</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">6</td>
+<td align="center">7</td>
+<td align="center">8</td>
+<td align="center">9</td>
+<td align="center">10</td>
+<td align="center">11</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="center">13</td>
+<td align="center">14</td>
+<td align="center">15</td>
+<td align="center">16</td>
+<td align="center">17</td>
+<td align="center">18</td>
+</tr>
+<tr>
+<td align="center">19</td>
+<td align="center">20</td>
+<td align="center">21</td>
+<td align="center">22/td>
+<td align="center">23</td>
+<td align="center">24</td>
+<td align="center">25</td>
+</tr>
+<tr>
+<td align="center">26</td>
+<td align="center">27</td>
+<td align="center">28</td>
+<td align="center">29</td>
+<td align="center">30</td>
+<td align="center">31</td>
+<td align="center"></td>
+</tr>
+</tbody>
+</table>
