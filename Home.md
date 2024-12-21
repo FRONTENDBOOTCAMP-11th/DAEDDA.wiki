@@ -96,8 +96,8 @@
 <td align="center">15</td>
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9012%E2%80%9016-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">16</a></td>
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9012%E2%80%9017-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">17</a></td>
-<td align="center">18</td>
-<td align="center">19</td>
+<td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9012%E2%80%9018-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">18</a></td>
+<td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9012%E2%80%9019-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">19</a></td>
 <td align="center">20</td>
 <td align="center">21</td>
 </tr>
