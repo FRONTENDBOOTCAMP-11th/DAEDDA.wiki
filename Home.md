@@ -12,13 +12,13 @@ Front-End BootCamp 11기 파이널 프로젝트
 <a href="#">이도영</a>
 </th>
 <th>
-<a href="#">오동환</a>
-</th>
-<th>
 <a href="#">이희연</a>
 </th>
 <th>
 <a href="#">전선아</a>
+</th>
+<th>
+<a href="#">오동환</a>
 </th>
 </tr>
 </thead>
@@ -28,13 +28,13 @@ Front-End BootCamp 11기 파이널 프로젝트
 <img width="200px" src="" />
 </td>
 <td>
+<img width="200px" src="" />
+</td>
+<td>
+<img width="200px" src="" />
+</td>
+<td>
 <img width="200px" src="https://github.com/user-attachments/assets/8be13091-081f-4789-a769-d7ec97e7ab26" />
-</td>
-<td>
-<img width="200px" src="" />
-</td>
-<td>
-<img width="200px" src="" />
 </td>
 </tr>
 </tbody>
@@ -42,10 +42,10 @@ Front-End BootCamp 11기 파이널 프로젝트
 
 ## 역할 분담
 
-이도영 - 
-오동환 -   
-이희연 - 
-전선아 -  
+- 이도영 - 구인자 페이지 (대타 등록, 대타 상세, PR 등록, PR 상세) 
+- 이희연 - 유저 페이지 (회원가입, 로그인, 약관 동의)
+- 전선아 - 마이페이지 (마이페이지, 회원 정보 수정, 관심 목록, 나에 대한 리뷰)
+- 오동환 - 구직자 페이지 (등록된 대타 리스트, 리뷰 보기, 리뷰 쓰기)
 
 ## 참고 자료
 
