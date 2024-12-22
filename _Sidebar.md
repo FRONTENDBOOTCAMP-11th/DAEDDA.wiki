@@ -2,7 +2,7 @@
 ## Team
 <ul>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%F0%9F%8F%A0-%ED%8C%80-%EB%AC%B8%ED%99%94">🏠 팀 문화</a></li>
-<li><a href="#">🤙 컨벤션</a></li>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%F0%9F%A4%99-%EC%BB%A8%EB%B2%A4%EC%85%98">🤙 컨벤션</a></li>
 </ul>
 
 ## Progress
