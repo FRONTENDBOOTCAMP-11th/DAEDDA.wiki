@@ -1,4 +1,10 @@
 ## [Home](https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki)
+## Team
+<ul>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94-%F0%9F%8F%A0">🏠 팀 문화</a></li>
+<li><a href="#">🤙 컨벤션</a></li>
+</ul>
+
 ## Progress
 <details>
 <summary>📢 데일리 스크럼</summary>
