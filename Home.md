@@ -11,16 +11,16 @@
 <thead>
 <tr>
 <th>
-<a href="#">이도영</a>
+<a href="https://github.com/doyoung1002">이도영</a>
 </th>
 <th>
-<a href="#">이희연</a>
+<a href="https://github.com/yeon1ee">이희연</a>
 </th>
 <th>
-<a href="#">전선아</a>
+<a href="https://github.com/JeonSuna">전선아</a>
 </th>
 <th>
-<a href="#">오동환</a>
+<a href="https://github.com/iamodh">오동환</a>
 </th>
 </tr>
 </thead>
