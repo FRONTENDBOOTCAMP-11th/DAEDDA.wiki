@@ -59,6 +59,8 @@
 
 - [노션 페이지](https://www.notion.so/1-2597dd8bad8d489aa509c3d73c7f65ea)
 
+- [요구사항 정의서](https://docs.google.com/spreadsheets/d/1MJas5B3M0HXrkG59m5QjEXxHJ52FVO51crdhdkV1XZ0/edit?gid=0#gid=0)
+
 ## 데일리 스크럼
 ### 12월
 <table role="table">
