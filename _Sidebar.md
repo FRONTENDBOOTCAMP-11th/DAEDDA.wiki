@@ -61,7 +61,7 @@
 <ul>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%ED%97%A4%EB%8D%94%EC%99%80-%ED%91%B8%ED%84%B0-%EA%B3%A0%EC%A0%95%ED%9B%84-%EC%BB%A8%ED%85%90%EC%B8%A0-%EC%8A%A4%ED%81%AC%EB%A1%A4%ED%95%98%EA%B8%B0">헤더와 푸터 고정후 컨텐츠 스크롤하기</a>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/useMatch%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%A1%B0%EA%B1%B4%EB%B6%80-%EB%A0%8C%EB%8D%94%EB%A7%81">useMatch를 이용하여 조건부 렌더링</a>
-<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%ED%85%8C%EC%9D%BC%EC%9C%88%EB%93%9C-%EB%8F%99%EC%A0%81">테일윈드 동적 클래스</a>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%ED%85%8C%EC%9D%BC%EC%9C%88%EB%93%9C-%EB%8F%99%EC%A0%81-%ED%81%B4%EB%9E%98%EC%8A%A4">테일윈드 동적 클래스</a>
 </ul>
 
 </details>
