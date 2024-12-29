@@ -46,7 +46,9 @@
 <summary>🤔 주간 스프린트 회고</summary>
 <ul>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0">1주차 스프린트 회고</a></li>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0">2주차 스프린트 회고</a></li>
 </ul>
+
 </details>
 
 ## Notes
