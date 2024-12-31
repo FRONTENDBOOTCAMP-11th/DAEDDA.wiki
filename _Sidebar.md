@@ -10,7 +10,8 @@
 <details>
 <summary>📢 데일리 스크럼</summary>
 
-<ul>1월
+<ul>
+12월
 <li>
 <a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9012%E2%80%9016-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-12-16 월요일</a>
 </li>
@@ -42,7 +43,7 @@
 <a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9012%E2%80%9031-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-12-31-화요일</a>
 </li>
 
-
+1월
 <li>
 <a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9002-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-02-화요일</a>
 </li>
