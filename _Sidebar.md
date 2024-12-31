@@ -11,7 +11,6 @@
 <summary>📢 데일리 스크럼</summary>
 
 <ul>
-<br />
 12월
 <br />
 <li>
