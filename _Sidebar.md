@@ -9,7 +9,7 @@
 ## Progress
 <details>
 <summary>📢 데일리 스크럼</summary>
-# 12월
+## 12월
 <ul>
 <li>
 <a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9012%E2%80%9016-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-12-16 월요일</a>
