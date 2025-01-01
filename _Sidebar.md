@@ -51,49 +51,49 @@
 <a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9002-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-02-목요일</a>
 </li>
 <li>
-<a href="">2024-01-03-금요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9003-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-03-금요일</a>
 </li>
 <li>
-<a href="">2024-01-06-월요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9006-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-06-월요일</a>
 </li>
 <li>
-<a href="">2024-01-07-화요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9007-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-07-화요일</a>
 </li>
 <li>
-<a href="">2024-01-08-수요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9008-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-08-수요일</a>
 </li>
 <li>
-<a href="">2024-01-09-목요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9009-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-09-목요일</a>
 </li>
 <li>
-<a href="">2024-01-10-금요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9010-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-10-금요일</a>
 </li>
 <li>
-<a href="">2024-01-13-월요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9013-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-13-월요일</a>
 </li>
 <li>
-<a href="">2024-01-14-화요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9014-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-14-화요일</a>
 </li>
 <li>
-<a href="">2024-01-15-수요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9015-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-15-수요일</a>
 </li>
 <li>
-<a href="">2024-01-16-목요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9016-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-16-목요일</a>
 </li>
 <li>
-<a href="">2024-01-17-금요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9017-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-17-금요일</a>
 </li>
 <li>
-<a href="">2024-01-20-월요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9020-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-20-월요일</a>
 </li>
 <li>
-<a href="">2024-01-21-화요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9021-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-21-화요일</a>
 </li>
 <li>
-<a href="">2024-01-22-수요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9022-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-22-수요일</a>
 </li>
 <li>
-<a href="">2024-01-23-목요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9023-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-23-목요일</a>
 </li>
 </ul>
 
