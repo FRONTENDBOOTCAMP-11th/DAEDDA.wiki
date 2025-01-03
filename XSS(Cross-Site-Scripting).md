@@ -2,7 +2,7 @@
 
 현재 textarea를 사용하고, input 데이터를 서버 전송 하고 그리고 이를 브라우저에 출력하는 과정에서 문제가 생겼다.
 그것은 내용이 태그까지 포함이 되어 출력이 되는 것이다.
-![image](https://github.com/user-attachments/assets/37cb608d-f107-4228-b205-70eebd6b07ff)
+![image](https://github.com/user-attachments/assets/37cb608d-f107-4228-b205-70eebd6b07ff)<br />
 이것이 출력되는 이유는 {} 내부의 값이 HTML 코드가 포함된 문자열인 경우 HTML 태그를 인코딩해서 처리하므로, 브라우저에는 태그가 그대로 보인다.
 이러한 이유로 태그가 보이는 것인데, 단순 태그가 보이는 것이 문제가 아닌 보안상의 문제가 생길수 있다.
 이는 XSS 공격이라고 하는데, XSS(Cross Site Scripting)같은 공격이 있다.
