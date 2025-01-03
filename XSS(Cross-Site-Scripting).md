@@ -25,8 +25,12 @@ DOMPurify를 통해 데이터를 정제한 후 렌더링함으로써 보안 문�
   import DOMPurify from "dompurify";
   const sanitizedContent = DOMPurify.sanitize(`${data?.item.content}`);
 ```
-위와 같이 import를 하고 설치를 해야한다. npm install dompurify를 해야한다.
-그리고 사용하고자 하는 곳이
+1. 위와 같이 import를 하고 설치를 해야한다. npm install dompurify를 해야한다.
+2. 보안이 필요한 부분을 sanitize 메서드에 전달한다. 그리고 변수가 필요한 경우
+아래와 같이 변수에 할당한다. 
+const sanitizedContent = DOMPurify.sanitize(`${data?.item.content}`);
+
+3. 그리고 사용하고자 하는 곳에 아래와 같이 입력한다. __html:의 뒷부분에 아까 변수를 넣어준다.
 
 ```
  <span dangerouslySetInnerHTML={{__html: sanitizedContent,}}></span>
