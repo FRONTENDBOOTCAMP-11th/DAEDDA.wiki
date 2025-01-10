@@ -154,7 +154,7 @@
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9007-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">7</a></td>
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9008-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">8</a></td>
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9009-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9</a></td>
-<td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9010-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10</a></td>
+<td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2025%E2%80%9001%E2%80%9010-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10</a></td>
 <td align="center">11</td>
 </tr>
 <tr>
