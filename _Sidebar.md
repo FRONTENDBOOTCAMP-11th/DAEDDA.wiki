@@ -11,7 +11,7 @@
 <summary>📢 데일리 스크럼</summary>
 
 
-## 12월
+### 12월
 <ul>
 <li>
 <a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9012%E2%80%9016-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-12-16 월요일</a>
@@ -45,7 +45,7 @@
 </li>
 </ul>
 
-## 1월
+### 1월
 <ul>
 <li>
 <a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/2024%E2%80%9001%E2%80%9002-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-01-02-목요일</a>
@@ -114,12 +114,27 @@
 ## Notes
 <details>
 <summary>🔧 기술 노트</summary>
+
+### 동환
 <ul>
-<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%ED%97%A4%EB%8D%94%EC%99%80-%ED%91%B8%ED%84%B0-%EA%B3%A0%EC%A0%95%ED%9B%84-%EC%BB%A8%ED%85%90%EC%B8%A0-%EC%8A%A4%ED%81%AC%EB%A1%A4%ED%95%98%EA%B8%B0">헤더와 푸터 고정후 컨텐츠 스크롤하기</a>
-<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/useMatch%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%A1%B0%EA%B1%B4%EB%B6%80-%EB%A0%8C%EB%8D%94%EB%A7%81">useMatch를 이용하여 조건부 렌더링</a>
-<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%ED%85%8C%EC%9D%BC%EC%9C%88%EB%93%9C-%EB%8F%99%EC%A0%81-%ED%81%B4%EB%9E%98%EC%8A%A4">테일윈드 동적 클래스</a>
-<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/XSS(Cross-Site-Scripting)">XSS 보안</a>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%ED%97%A4%EB%8D%94%EC%99%80-%ED%91%B8%ED%84%B0-%EA%B3%A0%EC%A0%95%ED%9B%84-%EC%BB%A8%ED%85%90%EC%B8%A0-%EC%8A%A4%ED%81%AC%EB%A1%A4%ED%95%98%EA%B8%B0">헤더와 푸터 고정후 컨텐츠 스크롤하기</a></li>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81%EC%9C%BC%EB%A1%9C-axios-%EC%9A%94%EC%B2%AD-%ED%9A%9F%EC%88%98-%EC%B5%9C%EC%86%8C%ED%99%94%ED%95%98%EA%B8%B0">리팩토링으로 axios 요청 횟수 최소화하기</a></li>
+</ul>
+
+### 선아
+<ul>
+
+<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/%ED%85%8C%EC%9D%BC%EC%9C%88%EB%93%9C-%EB%8F%99%EC%A0%81-%ED%81%B4%EB%9E%98%EC%8A%A4">테일윈드 동적 클래스</a></li>
+</ul>
+
+### 도영
+<ul>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/useMatch%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%A1%B0%EA%B1%B4%EB%B6%80-%EB%A0%8C%EB%8D%94%EB%A7%81">useMatch를 이용하여 조건부 렌더링</a></li>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-11th/DAEDDA/wiki/XSS(Cross-Site-Scripting)">XSS 보안</a></li>
+</ul>
+
+### 희연
+<ul>
 </ul>
 
 </details>
