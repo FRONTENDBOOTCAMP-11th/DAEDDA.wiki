@@ -64,7 +64,7 @@ navigate의 state를 사용해 리뷰 페이지로 전달하도록 구현했는�
   <tr>
     <th>페이지</th>
     <th>사용된 axios 요청 (이전)</th>
-    <th>사용된 axiod 요청 (이후)</th>
+    <th>사용된 axios 요청 (이후)</th>
   </tr></thead>
 <tbody>
   <tr>
